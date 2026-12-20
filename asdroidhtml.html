@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>asDROID</title>
+  <meta name="description" content="asDROID turns your computer into an Android gaming and editing machine, without Android Studio.">
+  <style>
+    :root {
+      --yellow: #fff784;
+      --water: #1b6ca8;
+      --deep: #0d3b66;
+      --ink: #111414;
+      --foam: #f2f9ff;
+      --bg: var(--yellow);
+      --text: var(--ink);
+      --panel: var(--yellow);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid var(--water); outline-offset: 3px; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+    header { padding: 72px 0 56px; }
+    h1 {
+      font-size: clamp(3.5rem, 14vw, 8rem);
+      line-height: 0.95;
+      margin: 0 0 24px;
+      letter-spacing: -0.03em;
+    }
+    .tag { font-size: clamp(1.2rem, 3vw, 1.7rem); max-width: 30ch; margin: 0 0 32px; font-weight: 600; }
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      background: #3c4142;
+      color: #fff;
+      margin-right: 12px;
+      margin-bottom: 12px;
+    }
+    .btn.alt { background: transparent; color: var(--text); border: 3px solid currentColor; }
+    .status {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #3c4142;
+      color: #fff784;
+      font-size: 0.95rem;
+    }
+
+    section { background: var(--panel); color: var(--ink); padding: 64px 0; border-top: 4px solid #3c4142; }
+    footer { border-top: 4px solid #3c4142; }
+    #how { background: #3c4142; color: #fff784; }
+    #how .btn { background: #fff784; color: #3c4142; }
+    h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); margin: 0 0 24px; letter-spacing: -0.01em; }
+    p { max-width: 62ch; }
+
+    .features { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 32px; }
+    .features h3 { margin: 0 0 6px; font-size: 1.25rem; }
+    .features p { margin: 0; }
+
+    ol { padding-left: 1.2em; max-width: 62ch; }
+    li { margin-bottom: 10px; }
+
+    footer { padding: 18px 0; font-size: 0.95rem; }
+
+    /* ---- sky blue accent: #82C8E4 ---- */
+    :root { --sky: #82c8e4; }
+    h1 { text-shadow: 5px 5px 0 var(--sky); }
+    h2 { display: inline-block; padding-bottom: 6px; border-bottom: 6px solid var(--sky); }
+    .features > div {
+      background: var(--sky);
+      color: #111414;
+      padding: 24px;
+      border: 3px solid #3c4142;
+      border-radius: 18px;
+      box-shadow: 6px 6px 0 #3c4142;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .features > div:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 #3c4142; }
+    .btn { border: 3px solid #3c4142; transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease; }
+    .btn:hover { transform: translateY(-3px); background: var(--sky); color: #111414; }
+    .btn.alt:hover { background: var(--sky); border-color: #3c4142; }
+    .status { border: 3px solid var(--sky); }
+    #how h2 { border-bottom-color: var(--sky); }
+    #how li::marker { color: var(--sky); font-weight: 700; }
+    #how .btn:hover { background: var(--sky); color: #111414; }
+        footer { background: var(--sky); color: #111414; border-top: 4px solid #3c4142; }
+    @media (max-width: 520px) {
+      .features > div { box-shadow: 4px 4px 0 #3c4142; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>asDROID</h1>
+      <p class="tag">An Android machine inside your computer. Play, edit, and keep your files.</p>
+      <a class="btn" href="#how">See how it works</a>
+      <a class="btn alt" href="https://github.com/sardashlok-arch/asdroid">View on GitHub</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Android on your desktop, without the setup pain</h2>
+      <p>Running Android on a computer usually means installing Android Studio, configuring emulators, and fiddling with settings. asDROID skips all of that. Install it, open it, and you have a full Android virtual machine ready to use.</p>
+      <div class="features">
+        <div>
+          <h3>No Android Studio</h3>
+          <p>No developer tools to download or learn. asDROID handles the VM for you.</p>
+        </div>
+        <div>
+          <h3>Games and editing apps</h3>
+          <p>Use your Android games and your favorite mobile editing apps on a bigger screen.</p>
+        </div>
+        <div>
+          <h3>Your files stay saved</h3>
+          <p>Projects, saves, and downloads are kept between sessions, so you never start over.</p>
+        </div>
+        <div>
+          <h3>Same on every system</h3>
+          <p>Meant to work the same on Windows, Mac, and Linux, so your setup follows you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol>
+        <li>Download and open asDROID.</li>
+        <li>It sets up a ready-to-use Android virtual machine for you.</li>
+        <li>Install your apps and games, and start using them.</li>
+        <li>Everything you make is saved to your asDROID storage.</li>
+      </ol>
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="wrap">
+    </div>
+  </footer>
+</body>
+</html>
